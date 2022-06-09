@@ -1,6 +1,0 @@
-* Documentation (EN)
-  * [Documentation](en-readme.md)
-  * [License](en-license.md)
-* Dokumentation (DE)
-  * [Dokumentation](de-readme.md)
-  * [Lizenzvereinbarung](de-readme.md)
