@@ -26,7 +26,7 @@ So bleibt nur der Weg offen, die gewünschte Struktur von Hand neu anzulegen.
 ist bequem über das Microsoft Windows Explorer Kontextmenü erreichbar.
 
 **Screenshot des Kontextmenüs (Windows 10 Dark Mode)**
-![Screenshot Kontextmenü Windows 10 Dark Mode](./_assets/images/contextmenu-win10-dark.png)
+![Screenshot Kontextmenü Windows 10 Dark Mode](./de/_assets/images/contextmenu-win10-dark.png)
 
 ---
 
