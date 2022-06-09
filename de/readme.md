@@ -62,7 +62,7 @@ gespeichert und danach auf das Verzeichnis *Ziel* angewendet werden.
 
 |Quelle|Ziel|
 |-|-|-|
-|![Quellstruktur (Struktur)](_assets/images/source-structure-highlighted-win10-dark.png) | ![Zielstruktur (nachher)](_assets/images/target-structure-after-highlighted-win10-dark.png) |
+|![Quellstruktur (Struktur)](./_assets/images/source-structure-highlighted-win10-dark.png) | ![Zielstruktur (nachher)](_assets/images/target-structure-after-highlighted-win10-dark.png) |
 Struktur unterhalb des Verzeichnisses *Quelle* | Struktur unterhalb des Verzeichnisses *Ziel*
 
 ---
